@@ -1,0 +1,6 @@
+{
+  "case": "cancel",
+  "phase": "EXECUTING",
+  "message": "Retrieving the {target} cup. To cancel the delivery, clearly say \"Cancel\" or \"Stop.\" If the command is not recognized, please try again. The robot will stop once the cancellation is accepted.",
+  "rationale": "During the cancellation voice trial, the speech recognizer had difficulty understanding my spoken \"Cancel\" command. This made it unclear whether the robot had received my request to stop. I redesigned the EXECUTING feedback to explicitly tell the user that both \"Cancel\" and \"Stop\" are supported commands and to retry if recognition fails. The goal is to make cancellation instructions clearer and help the user understand that the robot has not stopped until the command is accepted."
+}

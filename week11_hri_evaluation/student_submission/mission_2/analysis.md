@@ -1,0 +1,5 @@
+In the baseline cancellation trial, the speech recognizer had difficulty understanding my spoken "Cancel" command, making it unclear whether the robot had received my instruction to stop. The original EXECUTING feedback did not identify alternative cancellation commands.
+
+I redesigned the feedback to explicitly tell the user that both "Cancel" and "Stop" are supported and to retry if recognition fails. During the retest, I said "Stop," which was correctly transcribed and recognized as a CANCEL event. The controller responded with "cancel," transitioning the robot from EXECUTING to CANCELLED at the yellow checkpoint.
+
+Both trials ended in cancellation without transferring a cup. The improvement was clearer guidance about the available voice commands, rather than a change to the speech recognition algorithm. The retest demonstrated a successful alternative command, although it does not establish that the recognizer became more accurate.

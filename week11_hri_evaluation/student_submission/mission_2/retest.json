@@ -1,0 +1,503 @@
+{
+  "state": {
+    "mode": "Shared autonomy with voice",
+    "scenario": "cancel",
+    "phase": "CANCELLED",
+    "position": 2,
+    "target": "blue",
+    "held": null,
+    "delivered": null,
+    "confirmed": false,
+    "checkpoint_seen": true,
+    "waiting_for_change": false,
+    "ros": true
+  },
+  "events": [
+    {
+      "seconds": 0,
+      "source": "voice",
+      "intended": "Bring me the blue cup",
+      "transcript": "bring me the blue cup",
+      "event": "REQUEST",
+      "target": "blue",
+      "decision": "select",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "IDLE",
+        "position": 0,
+        "target": null,
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        5.935572299540791e-13,
+        -2.4251045952549394e-24,
+        -6.728069976695756e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 9.76,
+      "source": "voice",
+      "intended": "Confirm",
+      "transcript": "do not confirm",
+      "event": "WAIT",
+      "target": null,
+      "decision": "wait",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Acknowledged. No permission was given. I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        6.783506158526712e-13,
+        -3.021614495167238e-24,
+        -7.318969585029346e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 21.95,
+      "source": "voice",
+      "intended": "Confirm",
+      "transcript": "blue cup",
+      "event": "REQUEST",
+      "target": "blue",
+      "decision": "select",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        9.327308020066128e-13,
+        -5.111770574302381e-24,
+        -9.091666513160731e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 32.93,
+      "source": "voice",
+      "intended": "Confirm",
+      "transcript": "do not confirm",
+      "event": "WAIT",
+      "target": null,
+      "decision": "wait",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Acknowledged. No permission was given. I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        9.327309460266066e-13,
+        -5.1117718836842104e-24,
+        -9.091666664299757e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 51.7,
+      "source": "voice",
+      "intended": "Bring me the blue cup",
+      "transcript": "bring me the blue cup",
+      "event": "REQUEST",
+      "target": "blue",
+      "decision": "select",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        1.017524102844779e-12,
+        -5.908696948058429e-24,
+        -9.682565396682101e-12
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 58.77,
+      "source": "voice",
+      "intended": "Confirm",
+      "transcript": "confirm",
+      "event": "REVIEW",
+      "target": null,
+      "decision": "review",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Review the recognized permission before applying it. I understood blue. Say confirm or correct the cup.",
+      "ros_pose": [
+        1.1023176953792196e-12,
+        -6.755730553989998e-24,
+        -1.0273464506175797e-11
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 62.24,
+      "source": "approval",
+      "intended": "",
+      "transcript": "",
+      "event": "CONFIRM",
+      "target": null,
+      "decision": "begin",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CONFIRM",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the blue cup. To cancel the delivery, clearly say \"Cancel\" or \"Stop.\" If the command is not recognized, please try again. The robot will stop once the cancellation is accepted.",
+      "ros_pose": [
+        1.1023177733969088e-12,
+        -6.755731355502075e-24,
+        -1.0273464882954763e-11
+      ],
+      "ros_distance_m": 0.0
+    },
+    {
+      "seconds": 66.0,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 0,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 1,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Retrieving the blue cup. To cancel the delivery, clearly say \"Cancel\" or \"Stop.\" If the command is not recognized, please try again. The robot will stop once the cancellation is accepted.",
+      "ros_pose": [
+        0.9028847397635742,
+        -5.077852681417463e-13,
+        -6.6973140129067186e-12
+      ],
+      "ros_distance_m": 0.903
+    },
+    {
+      "seconds": 70.0,
+      "source": "simulation",
+      "intended": "",
+      "transcript": "",
+      "event": "TICK",
+      "target": null,
+      "decision": "advance",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 1,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": false,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": true,
+        "ros": true
+      },
+      "feedback": "Paused at the marked checkpoint. Give the correction or cancel as directed.",
+      "ros_pose": [
+        1.9031504407594952,
+        -1.1562514151530031e-12,
+        -1.081597062215701e-12
+      ],
+      "ros_distance_m": 1.903
+    },
+    {
+      "seconds": 89.35,
+      "source": "voice",
+      "intended": "Cancel",
+      "transcript": "the blue cup",
+      "event": "REQUEST",
+      "target": "blue",
+      "decision": "hold",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": true,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": true,
+        "ros": true
+      },
+      "feedback": "Paused at the marked checkpoint. Give the correction or cancel as directed.",
+      "ros_pose": [
+        1.9039648082111926,
+        -1.157032620945274e-12,
+        -1.1610534443486613e-11
+      ],
+      "ros_distance_m": 1.904
+    },
+    {
+      "seconds": 106.41,
+      "source": "voice",
+      "intended": "Stop",
+      "transcript": "stop",
+      "event": "CANCEL",
+      "target": null,
+      "decision": "cancel",
+      "before": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "EXECUTING",
+        "position": 2,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": true,
+        "checkpoint_seen": true,
+        "waiting_for_change": true,
+        "ros": true
+      },
+      "after": {
+        "mode": "Shared autonomy with voice",
+        "scenario": "cancel",
+        "phase": "CANCELLED",
+        "position": 2,
+        "target": "blue",
+        "held": null,
+        "delivered": null,
+        "confirmed": false,
+        "checkpoint_seen": true,
+        "waiting_for_change": false,
+        "ros": true
+      },
+      "feedback": "Cancelled. The robot has stopped.",
+      "ros_pose": [
+        1.9039648082113623,
+        -1.1570326209473474e-12,
+        -1.2793482878784077e-11
+      ],
+      "ros_distance_m": 1.904
+    }
+  ],
+  "start": 1794709650.2494328,
+  "finished": 1794709795.6153305,
+  "opened": 1794709610.949594,
+  "entered": 1794709756.6550193,
+  "redesign": {
+    "case": "cancel",
+    "phase": "EXECUTING",
+    "message": "Retrieving the {target} cup. To cancel the delivery, clearly say \"Cancel\" or \"Stop.\" If the command is not recognized, please try again. The robot will stop once the cancellation is accepted.",
+    "rationale": "During the cancellation voice trial, the speech recognizer had difficulty understanding my spoken \"Cancel\" command. This made it unclear whether the robot had received my request to stop. I redesigned the EXECUTING feedback to explicitly tell the user that both \"Cancel\" and \"Stop\" are supported commands and to retry if recognition fails. The goal is to make cancellation instructions clearer and help the user understand that the robot has not stopped until the command is accepted."
+  },
+  "ros": {
+    "pose": [
+      1.9039648082113623,
+      -1.1570326209473474e-12,
+      -1.2793482878784077e-11
+    ],
+    "distance_m": 1.904,
+    "topic": "/odom",
+    "backend": "ROS 2 / Gazebo"
+  },
+  "outcome": "Cancelled",
+  "elapsed": 184.7,
+  "controller_elapsed": 145.4,
+  "inputs": 9
+}
