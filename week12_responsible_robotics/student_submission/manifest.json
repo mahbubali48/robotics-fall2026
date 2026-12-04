@@ -1,34 +1,14 @@
 {
-  "schema_version": 1,
-  "lab_id": "week12_responsible_robotics",
-  "generated_at": "2026-12-02T06:23:06.476704+00:00",
-  "student": {
-    "name": "Mahbub Ali",
-    "email": "mahbub.ali86@login.cuny.edu"
-  },
-  "completed_missions": [
-    "mission_1",
-    "mission_2",
-    "mission_3"
-  ],
-  "checked_run_ids": {
-    "mission_1": "504ad6ea6e81",
-    "mission_2": "aee778f0da58",
-    "mission_3": "f335fd34d998"
-  },
-  "files": [
-    ".gitkeep",
-    "autosave/responses.json",
-    "autosave/responses.md",
-    "final_reflection.md",
-    "mission_1/explanation.md",
-    "mission_1/run.csv",
-    "mission_1/submission.json",
-    "mission_2/explanation.md",
-    "mission_2/run.csv",
-    "mission_2/submission.json",
-    "mission_3/explanation.md",
-    "mission_3/run.csv",
-    "mission_3/submission.json"
-  ]
+  "lab": "week12_responsible_robotics",
+  "schema": 3,
+  "sha256": {
+    "final_reflection.md": "e754c209a35c09613d6dacec7ed687b7636f59728d948a0545cfc6bfca3baf9a",
+    "mission_1/case_requirement_and_checks.json": "6ef9a1d8b705d2ab18f8c905a6bdca9792731751f8a7c3a0d03df9736c683553",
+    "mission_1/safeguard.py": "c4b7a1a97dbbb42dfaa4106532939976d2c0349eb1905a9be5cbc82ee021dd2a",
+    "mission_2/evaluation_and_review.json": "992b3a8501fd54ad5ab69b87385734d423e68177049c10e2074d43f408b441a0",
+    "mission_2/reviewed_safeguard.py": "6ba5660288cff30e24716e94f1c115412454fc6923058156354ed1b06e0a8328",
+    "revision_history.json": "aa85b49487594e0b2698e6d7ad46bb475882e3c96c8bd52cf6358e5219fb4c24",
+    "student.json": "e884783ee286b93bf6b78d4bf17bb890631778ba6eedf6bfcb0658462186a11c",
+    "technical_synthesis.md": "329acdcbeb06ab5430925edd400afed48cca6dd01ae342b6cbe6883bf6efdc8f"
+  }
 }

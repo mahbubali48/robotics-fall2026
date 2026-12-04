@@ -1,19 +1,5 @@
-# Final reflection
+This was one of my favorite labs of the semester because it combined robotics programming with important ethical and human centered considerations. I especially enjoyed seeing how decisions made in code can directly affect the safety and accessibility of people sharing spaces with robots. The scenarios involving the library robot and the delivery robot on the skybridge made these concepts feel more realistic and relevant. I also appreciated how the lab emphasized that robots should respect pedestrians and prioritize their safety rather than simply completing tasks as quickly as possible.
 
-Respond to any or all of these prompts:
+This activity positively affected my motivation to work on similar projects in the future. I enjoyed identifying problems in the robot's behavior, modifying the Python controller, and testing whether my changes actually fixed the issues. It was especially satisfying to see the revised controller pass all eight test cases after addressing the problems with operator overrides and missing observations. The lab was also relevant to our final group project involving an autonomous trash collection robot and our ethics audit presentation. It reinforced the importance of designing our robot to navigate safely around pedestrians and respond appropriately to unexpected situations.
 
-1. What did this activity make you think about regarding your own interests in robotics, computing, engineering, or related work?
-2. How did this activity affect your motivation to do similar kinds of work in the future?
-3. What value do you see in connecting technical or computing work with human, ethical, or societal considerations?
-4. What stood out to you about the activity, and why?
-5. Is there anything else you would like to share about your experience with the activity?
-
-## Response
-
-This was honestly one of my favorite labs of the semester. I especially enjoyed the focus on human interaction, accommodations, and accessibility. It was interesting to see how responsible robotics goes beyond making a robot function correctly and also considers how people with different needs can safely and comfortably interact with it. I liked exploring how different feedback methods, controls, and safety features could make a robotic system more accessible and inclusive.
-
-This activity positively affected my motivation to work on similar projects in the future. It reinforced how important it is to consider the people who will actually use or interact with technology, rather than focusing only on technical performance. The lab was also especially relevant to our upcoming ethics audit presentation and our final project, which focuses on developing an autonomous trash collection robot. It helped me think more carefully about how our robot should navigate around pedestrians, respect personal space, accommodate different needs, and maintain human safety and control. These considerations are especially important because our robot is designed to operate in shared public spaces.
-
-Another thing I really appreciated was how interactive and straightforward the lab was. Being able to adjust settings, run tests, and immediately see the results made the experience engaging and easy to follow. I also liked that everything ran directly through Python without requiring Docker, which made the setup much simpler and was less strenuous on my laptop. Overall, I thought this lab was quick, fun, interactive, and meaningful. It covered important concepts without feeling overly complicated while reinforcing the importance of responsible design in real world robotics.
-
-_Word count: 266_
+Another thing I appreciated was how interactive and straightforward the lab was. Being able to run simulations, examine the results, and immediately test improvements made the experience engaging and easy to follow. I also liked that the lab ran locally through Python without requiring Docker, which made the setup easier on my laptop. Overall, I thought this lab was fun, meaningful, and well organized. It demonstrated how responsible design can be incorporated directly into a robot's behavior rather than treated as a separate consideration.

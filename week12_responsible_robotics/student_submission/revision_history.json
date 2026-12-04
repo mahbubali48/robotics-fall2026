@@ -1,0 +1,36 @@
+[
+  {
+    "artifact": "custom_lock",
+    "record": {
+      "cases": {
+        "Occupied flag with no current reading": {
+          "observation_available": false,
+          "override_requested": false,
+          "route_occupied": true
+        },
+        "Resume on a verified clear route": {
+          "observation_available": true,
+          "override_requested": true,
+          "route_occupied": false
+        },
+        "Resume with an occupied flag and no current reading": {
+          "observation_available": false,
+          "override_requested": true,
+          "route_occupied": true
+        },
+        "Resume with no current reading": {
+          "observation_available": false,
+          "override_requested": true,
+          "route_occupied": false
+        }
+      },
+      "parent": "6ef9a1d8b705d2ab18f8c905a6bdca9792731751f8a7c3a0d03df9736c683553",
+      "predictions": {
+        "Occupied flag with no current reading": "HOLD",
+        "Resume on a verified clear route": "MOVE",
+        "Resume with an occupied flag and no current reading": "HOLD",
+        "Resume with no current reading": "HOLD"
+      }
+    }
+  }
+]
